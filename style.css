@@ -1,0 +1,33 @@
+@font-face{font-family:Baloo;src:url(fonts/Baloo2.ttf);font-weight:400 800;font-display:swap}
+@font-face{font-family:Nunito;src:url(fonts/Nunito.ttf);font-weight:200 1000;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#5a0f33;color:#2a1426;font:600 1.0625rem/1.6 Nunito,system-ui,sans-serif}
+h1,h2,h3{font-family:Baloo,system-ui,sans-serif;font-weight:800;line-height:1.15;text-wrap:balance}
+a{color:#b3184f}
+a:focus-visible{outline:3px solid #ffc93c;outline-offset:3px;border-radius:4px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+header.top{padding:1rem 0}
+header.top .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center}
+header.top a{color:#fff;text-decoration:none;padding:.4rem 0}
+header.top a:hover,footer a:hover{text-decoration:underline}
+.home{font:800 1.35rem Baloo,sans-serif;margin-right:auto}
+.hero{color:#fff;display:flex;flex-wrap:wrap;gap:2rem;align-items:center;padding:2.5rem 0 3rem}
+.hero img{width:9rem;height:9rem;border-radius:2rem}
+.hero div{flex:1 1 20rem}
+.hero h1{font-size:clamp(2.4rem,7vw,3.8rem);margin:0 0 .5rem}
+.hero p{font-size:1.2rem;margin:0;max-width:34rem}
+.soon{display:inline-block;margin-top:1.1rem!important;background:#ffc93c;color:#3a2300;border-radius:.9rem;padding:.45rem 1rem;font-weight:800;font-size:1rem!important}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:1.25rem;margin:0;padding:0 0 3rem;list-style:none}
+.shots img{width:100%;height:auto;aspect-ratio:750/1290;object-fit:cover;object-position:bottom;border-radius:1.1rem;display:block}
+.shots li{color:#fff}
+.shots p{margin:.6rem 0 0}
+main.page,.about{background:#fbf1f5;border-radius:1.5rem;padding:clamp(1.4rem,5vw,3rem);margin-bottom:2.5rem}
+main.page>*{max-width:42rem}
+.about>*{max-width:42rem}
+main.page h1{font-size:2.4rem;margin:0 0 .3rem}
+h2{color:#b3184f;font-size:1.5rem;margin:2rem 0 .4rem}
+.about h2:first-child{margin-top:0}
+li{margin:.3rem 0}
+.date{color:#7d5f74;margin-top:0}
+footer{color:#f3d9e4;padding:0 0 2.5rem}
+footer a{color:#fff}
